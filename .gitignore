@@ -1,0 +1,11 @@
+# Artefatos de compilação
+*.o
+*.elf
+/bootloader
+
+# Imagens de disco (o disco é fornecido pela disciplina e contém a resposta do kernel)
+*.img
+
+# Material individual da disciplina e pacote de entrega
+ficha-*.txt
+*.zip
